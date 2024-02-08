@@ -1,5 +1,7 @@
 #!/bin/python3
 
+import utils.transport
+import utils.session
 import math
 import os
 import random
